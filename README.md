@@ -1,5 +1,7 @@
 # Physics Tracker（物理運動慢動作影像追蹤與師生協作系統）
 
+[開啟線上工具](https://physics.huabamagic.com/)
+
 免安裝 App、跨平台（iOS Safari / Android Chrome / Windows / macOS）的物理運動實驗分析系統。結合**手機端離線逐幀影像質心追蹤**與**大屏／筆電端即時投影、曲線擬合與 Excel 匯出**，適合高中與國中物理課堂示範及分組探究實驗。
 
 ---
